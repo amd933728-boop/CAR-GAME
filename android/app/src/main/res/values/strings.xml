@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Apex Street Racing 3D</string>
+    <string name="title_activity_main">Apex Street Racing 3D</string>
+    <string name="package_name">com.apexstreet.racing3d</string>
+    <string name="custom_url_scheme">com.apexstreet.racing3d</string>
+</resources>

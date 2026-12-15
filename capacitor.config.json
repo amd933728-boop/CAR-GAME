@@ -1,0 +1,12 @@
+{
+  "appId": "com.apexstreet.racing3d",
+  "appName": "Apex Street Racing 3D",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#090D16"
+  }
+}

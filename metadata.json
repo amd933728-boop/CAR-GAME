@@ -1,0 +1,6 @@
+{
+  "name": "Apex Street Racing 3D",
+  "description": "High-octane 3D arcade street racing game with drifting, Nitro boost, takedowns, 4 themed tracks, Career & Tournament modes, Mod Shop customization, and real-time PvP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
